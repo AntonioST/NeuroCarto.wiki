@@ -18,7 +18,7 @@ descriptions.
   * [Application View](start#application-view)
   * [Saved Files](start#saved-files)
 * [Tutorials](tutorial)
-  * [Example of using library code](notebooks/Example)
+  * [Example of using library code](../blob/master/doc/source/notebooks/Example.ipynb)
 
 ## Support formats
 
@@ -39,10 +39,6 @@ native file format: \*.imro.
 |---------|-------------------|-------------------|---------------------------|---------------------|
 | read    | yes               | yes               | yes                       | no                  |
 | write   | yes               | yes               | yes                       | no                  |
-
-## API Reference
-
-* [Chmap package](api/chmap)
 
 ## Contact Us
 
