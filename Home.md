@@ -48,8 +48,3 @@ native file format: \*.imro.
 
 * [Contact Us](contact)
 
-## Indices and tables
-
-* [Index](genindex)
-* [Module Index](py-modindex)
-* [Search Page](search)
