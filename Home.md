@@ -1,1 +1,55 @@
-Welcome to the chamap_editor wiki!
+<!-- ChmapEditor documentation master file, created by
+sphinx-quickstart on Fri Jan  5 04:31:12 2024.
+You can adapt this file completely to your liking, but it should at least
+contain the root `toctree` directive. -->
+
+# Welcome to ChmapEditor’s documentation!
+
+descriptions.
+
+## Contents
+
+* [Installation](install)
+  * [Install](install#install)
+  * [Optional dependency packages](install#optional-dependency-packages)
+  * [Build from source](install#build-from-source)
+* [Get Started](start)
+  * [Commandline options](start#commandline-options)
+  * [Application View](start#application-view)
+  * [Saved Files](start#saved-files)
+* [Tutorials](tutorial)
+  * [Example of using library code](notebooks/Example)
+
+## Support formats
+
+| package\\probe   | Neuropixels family        |
+|------------------|---------------------------|
+| native           | \*.imro (rw), \*.meta (r) |
+| probeinterface   | read/write                |
+| pandas           | write                     |
+| polars           | write                     |
+
+## Support probes
+
+### Neuropixels probe family
+
+native file format: \*.imro.
+
+| rw\\p   | Neuropixels 1.0   | Neuropixels 2.0   | 4-shank Neuropixels 2.0   | Neuropixels Ultra   |
+|---------|-------------------|-------------------|---------------------------|---------------------|
+| read    | yes               | yes               | yes                       | no                  |
+| write   | yes               | yes               | yes                       | no                  |
+
+## API Reference
+
+* [Chmap package](api/chmap)
+
+## Contact Us
+
+* [Contact Us](contact)
+
+## Indices and tables
+
+* [Index](genindex)
+* [Module Index](py-modindex)
+* [Search Page](search)
