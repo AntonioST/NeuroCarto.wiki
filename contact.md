@@ -7,3 +7,5 @@
 ## Contributors
 
 ## Bug and Issue Reports
+
+[github issue](https://github.com/AntonioST/chamap_editor/issues).

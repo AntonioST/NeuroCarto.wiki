@@ -5,7 +5,8 @@ contain the root `toctree` directive. -->
 
 # Welcome to ChmapEditor’s documentation!
 
-descriptions.
+Neuropixels channelmap editor is an editor for generate a custom channelmap from
+a given electrode-density blueprint.
 
 ## Contents
 
@@ -13,6 +14,7 @@ descriptions.
   * [Install](install#install)
   * [Optional dependency packages](install#optional-dependency-packages)
   * [Build from source](install#build-from-source)
+  * [Build Document](install#build-document)
 * [Get Started](start)
   * [Commandline options](start#commandline-options)
   * [Application View](start#application-view)

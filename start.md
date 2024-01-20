@@ -38,16 +38,16 @@ Bokeh Application:
 ## Application View
 
 ![image](_static/fig3a.png)
-* Left
+* Left panel
   * Channelmap File
-    * 1. Input
+    * Input (input-text-field).
 
       Channelmap files lists under -C PATH
     * New/Load/Save
-      * New:Create a new channelmap
-      * Load: load channelmap from A.
-      * Save: Save current channelmap into B.
-    * 1. Save
+      * New: Create a new channelmap
+      * Load: load channelmap from input-text-field.
+      * Save: Save current channelmap into output-text-field.
+    * Save (output-text-field)
 
       saved channelmap filename.
   * State
@@ -55,11 +55,11 @@ Bokeh Application:
     Select/Unselect electrodes that selected by rectangle-tool.
   * Policy
 
-    Set electrode policy for electrodes selected by rectangle-tool.
+    Set electrode selection policy for electrodes selected by rectangle-tool.
   * Log
 
     application log messages.
-* Middle
+* Middle panel
   * Probe
 
     Probe[CODE] CURRENT/TOTAL
@@ -87,11 +87,11 @@ Bokeh Application:
 
       Atlas mouse image that controlled by right controls.
     * rectangle-tool example
-* Right
+* Right panel
   * Atlas Brain control groups
 
     Control image’s scaling and rotating. (move controlled by figure-tools)
-  * Electrode Density Curve
+  * Electrode Density Curve along shanks
 
     display electrode density curve (blue) along shanks.
 
