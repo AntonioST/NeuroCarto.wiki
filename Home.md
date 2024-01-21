@@ -11,7 +11,9 @@ a given electrode-density blueprint.
 ## Contents
 
 * [Installation](install)
+  * [Require](install#require)
   * [Install](install#install)
+  * [Run](install#run)
   * [Optional dependency packages](install#optional-dependency-packages)
   * [Build from source](install#build-from-source)
   * [Build Document](install#build-document)

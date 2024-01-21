@@ -1,5 +1,9 @@
 # Installation
 
+## Require
+
+Require Python `3.10`, and (recommended) a Python virtual environment.
+
 ## Install
 
 * **warning:**
@@ -9,16 +13,22 @@
 pip install chmap
 ```
 
+## Run
+
+```shell
+chmap
+```
+
 ## Optional dependency packages
 
-* bg-atlasapi Atlas Brain background image supporting.
-* Pillow, tifffile other background image format supporting.
-* probeinterface probe/channelmap format import/export
-* pandas, polars channelmap data export.
+* `bg-atlasapi` Atlas Brain background image supporting.
+* `Pillow`, `tifffile` other background image format supporting.
+* `probeinterface` probe/channelmap format import/export
+* `pandas`, `polars` channelmap data export.
 
 ## Build from source
 
-1. create python environment. Here use conda as example.
+1. create python environment. Here use `conda` as example.
    ```shell
    conda create -n chmap python~=3.10.0
    conda activate chmap
@@ -55,7 +65,7 @@ pip install chmap
    cd doc
    make html
    ```
-3. open generated html at doc/build/html/index.html.
+3. open generated html at `doc/build/html/index.html`.
 
 ### build github wiki
 
@@ -70,7 +80,7 @@ For contributors only.
    ```shell
    make markdown
    ```
-3. check the output at doc/wiki. Note that the rst output may be not suitable for md.
+3. check the output at `doc/wiki`. Note that the `rst` output may be not suitable for `md`.
    Check the git difference and modify the contents are necessary.
 
 ## testing library versions
