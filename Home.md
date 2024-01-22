@@ -20,7 +20,11 @@ a given electrode-density blueprint.
 * [Get Started](start)
   * [Commandline options](start#commandline-options)
   * [Application View](start#application-view)
-  * [Saved Files](start#saved-files)
+  * [Build your first channelmap](start#build-your-first-channelmap)
+* [Atlas Mouse Brain](atlas)
+  * [Install](atlas#install)
+  * [Commandline options](atlas#commandline-options)
+  * [Application View](atlas#application-view)
 * [Tutorials](tutorial)
   * [Example of using library code](../blob/master/doc/source/notebooks/Example.ipynb)
 
