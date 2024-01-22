@@ -56,6 +56,8 @@ chmap
 
 ## Build Document
 
+Make sure the package has been installed or added in `PYTHONPATH`.
+
 1. install extra dependencies.
    ```shell
    pip install -r requirements-doc.txt
