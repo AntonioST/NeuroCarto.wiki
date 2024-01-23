@@ -179,11 +179,9 @@ Once `First_map.imro` load, the other files are also loaded to restore states.
 
    ![custom-chmap](_static/custom-chmap.png)
 
-   If not, it means the current blueprint isn’t compatible with the Neuropixels’s hardware restriction. Please check [tips]()
+   If not, it means the current blueprint isn’t compatible with the Neuropixels’s hardware restriction. Please check [tips](#tips-on-building-custom-channelmap)
 6. Type the new filename for your channelmap in **Save filename** field.
 7. Press **Save**.
-
-<a id="tips"></a>
 
 ### Tips on building custom channelmap
 
