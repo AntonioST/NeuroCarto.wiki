@@ -27,6 +27,7 @@ a given electrode-density blueprint.
   * [Application View](atlas#application-view)
 * [Tutorials](tutorial)
   * [Example of using library code](../blob/master/doc/source/notebooks/Example.ipynb)
+  * [Extending Guideline](../blob/master/doc/source/notebooks/Extending.ipynb)
 
 ## Support formats
 
