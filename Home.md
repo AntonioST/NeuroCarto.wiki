@@ -17,7 +17,8 @@ a given electrode-density blueprint.
   * [Optional dependency packages](install#optional-dependency-packages)
   * [Build from source](install#build-from-source)
   * [Build Document](install#build-document)
-* [Get Started](start)
+  * [testing library versions](install#testing-library-versions)
+* [Get Start](start)
   * [Commandline options](start#commandline-options)
   * [Application View](start#application-view)
   * [Build your first channelmap](start#build-your-first-channelmap)
@@ -27,7 +28,9 @@ a given electrode-density blueprint.
   * [Application View](atlas#application-view)
 * [Tutorials](tutorial)
   * [Example of using library code](../blob/master/doc/source/notebooks/Example.ipynb)
-  * [Extending Guideline](../blob/master/doc/source/notebooks/Extending.ipynb)
+  * [Extending Guideline](../blob/master/doc/source/notebooks//Extending.ipynb)
+  * [Electrode selecting](../blob/master/doc/source/notebooks//Selecting.ipynb)
+  * [Statistics](../blob/master/doc/source/notebooks//Statistics.ipynb)
 
 ## Support formats
 

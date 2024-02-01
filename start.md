@@ -10,22 +10,26 @@ Then your default web-browser will popup ([http://localhost:5006/](http://localh
 
 * **warning:**
   we tested application in Google Chrome.
-* **important:**
-  Do not refresh the web-page.
 
 ## Commandline options
 
 ```default
-usage: chmap [-h] [-P NAME] [-C PATH] [--atlas NAME] [--atlas-root PATH] [--no-open-browser]
+usage: chmap [-h] [-P NAME] [--selector MODULE:NAME] [-C PATH] [--view MODULE:NAME,...] [--atlas NAME] [--atlas-root PATH] [--no-open-browser]
 
 options:
   -h, --help            show this help message and exit
   -P NAME, --probe NAME
                         use probe family. default use "npx" (Neuropixels probe family).
+  --selector MODULE:NAME
+                        use which electrode selection method
 
 Source:
   -C PATH, --chmap-dir PATH
                         channel saving directory
+
+View:
+  --view MODULE:NAME
+                        install extra views in right panel
 
 Atlas:
   --atlas NAME          atlas mouse brain name
@@ -140,7 +144,7 @@ Once you save a channelmap (use previous example), then you will get files under
 * `First_map.policy.npy`: electrode policies matrix
 * `First_map.config.json`: view configurations of each component, such as the coordinate of atlas mouse image.
 
-Once `First_map.imro` load, the other files are also loaded to restore states.
+Once First_map.imro load, the other files are also loaded to restore states.
 
 ### A custom channelmap
 
