@@ -26,3 +26,4 @@ Once `bg-atlasapi` installed, you can find a brain slice shown in the middle fig
 * scaling:
 * rotating:
 * change slice:
+* add masks:
