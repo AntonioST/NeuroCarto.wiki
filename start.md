@@ -14,9 +14,10 @@ Then your default web-browser will popup ([http://localhost:5006/](http://localh
 ## Commandline options
 
 ```default
-usage: chmap [-h] [-C PATH] [-P NAME] [--selector MODULE:NAME]
-    [--atlas NAME] [--atlas-root PATH] [--config-file FILE]
-    [--view MODULE:NAME] [--no-open-browser] [FILE]
+usage: chmap [-h] [-C PATH] [-P NAME] [--selector MODULE:NAME] [--atlas NAME]
+             [--atlas-root PATH] [--config-file FILE] [--view MODULE:NAME]
+             [--server-address URL] [--server-port PORT] [--no-open-browser]
+             [FILE]
 
 positional arguments:
   FILE                  open channelmap file.
@@ -41,12 +42,15 @@ Atlas:
 Bokeh Application:
   --config-file FILE    global config file.
   --view MODULE:NAME    install extra views in right panel
+  --server-address URL
+  --server-port PORT
   --no-open-browser     do not open browser when server starts
 ```
 
 ## Application View
 
-![image](_static/fig3a.png)
+![image](_static/fig4a.png)
+
 * Left panel
   * Channelmap File
     * Input (input-text-field).
@@ -98,7 +102,7 @@ Bokeh Application:
 
       Atlas mouse image that controlled by right controls.
 * Right panel
-  * Atlas Brain control groups. (required extra package. check [Atlas Mouse Brain](atlas#atlas))
+  * Atlas Brain control groups. (required extra package. check [Atlas Mouse Brain](atlas))
 
     Control image’s scaling and rotating. (move controlled by figure-tools)
   * Electrode Density Curve along shanks
@@ -160,7 +164,6 @@ Once First_map.imro load, the other files are also loaded to restore states.
 ### A custom channelmap
 
 1. Press **New** and choose a probe type to create/reset an empty channelmap.
-
 2. (optional) Move and adjust the atlas image to proper view according to your experimental goal.
 
    For example, I want to record signals from the Hippocampus.
@@ -187,17 +190,17 @@ Once First_map.imro load, the other files are also loaded to restore states.
 
    There are recommended steps for building a blueprint.
 
-    1. Set electrodes outside the brain with **forbidden** category, so forbidden electrodes are never selected.
+   1. Set electrodes outside the brain with **forbidden** category, so forbidden electrodes are never selected.
 
       select ![electrodes-outside](_static/electrodes-outside.png) set ![forbidden](_static/forbidden.png)
 
-    2. Set electrodes around the regions of interest (Hippocampus structure here) with **Set** or **Full Density** category.
+   2. Set electrodes around the regions of interest (Hippocampus structure here) with **Set** or **Full Density** category.
 
       ![roi](_static/roi.png)
-
-    3. Set the other electrodes with a category.
-
-    4. A valid channelmap will be updated automatically ![auto](_static/auto.png).
+   
+   3. Set the other electrodes with a category.
+   
+   4. A valid channelmap will be updated automatically ![auto](_static/auto.png).
 
 5. Check text becomes ![probe-desp](_static/probe-desp.png) at the top of the figure.
 
