@@ -51,63 +51,103 @@ Bokeh Application:
 
 ![image](_static/fig4a.png)
 
-* Left panel
-  * Channelmap File
-    * Input (input-text-field).
+### Left panel
 
-      Channelmap files lists under -C PATH
-    * New/Load/Save
-      * New: Create a new channelmap
-      * Load: load channelmap from input-text-field.
-      * Save: Save current channelmap into output-text-field.
-    * Save (output-text-field)
+<!--copy from sphinx html output -->
+<div class="wy-table-responsive"><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td rowspan="4"><p><img alt="fig4a-left" src="_static/fig4a-left.png"></p></td>
+<td><p><strong>ChannelMap File</strong></p>
+<dl class="simple">
+<dt>Input file</dt><dd><p>Channelmap files lists under <cite>-C PATH</cite>.</p>
+</dd>
+</dl>
+<ul class="simple">
+<li><p>New : Create a new channelmap from supporting probe types.</p></li>
+<li><p>Load : load channelmap file from the <em>Input file</em> .</p></li>
+<li><p>Save: Save current channelmap file.</p></li>
+</ul>
+<dl class="simple">
+<dt>Save filename</dt><dd><p>The filename give to the saved channelmap file.</p>
+</dd>
+</dl>
+</td>
+</tr>
+<tr class="row-even"><td><p><strong>Electrode State</strong></p>
+<p>Select/Unselect electrodes that captured by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p><strong>Electrode Category</strong></p>
+<p>Set electrode category for electrodes captured
+by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">.</p>
+</td>
+</tr>
+<tr class="row-even"><td><p><strong>Log</strong></p>
+<p>Application logging messages.</p>
+</td>
+</tr>
+</tbody>
+</table></div>
 
-      saved channelmap filename.
-  * Electrode State
+### Top Panels
 
-    Select/Unselect electrodes that captured by rectangle-tool.
-  * Electrode Category
+![probe-desp](_static/probe-desp.png) Probe[CODE] CURRENT/TOTAL.
 
-    Set electrode category for electrodes captured by rectangle-tool.
-  * Log
+CODE
+: current probe type.
 
-    application log messages.
-* Middle panel
-  * Probe
+TOTAL
+: total channel number.
 
-    ![probe-desp](_static/probe-desp.png) `Probe[CODE] CURRENT/TOTAL`
+CURRENT
+: number of electrodes selected as channels.
 
-    where **CODE** indicates current probe type, **TOTAL** represents the total channels,
-    and **CURRENT** represents number of electrodes selected as channels.
-  * Tools
+![figure-toolbar](_static/figure-toolbar.png)
 
-    Bokeh provides figure tools, there are:
+Bokeh provides figure tools, there are:
 
-    ![figure-toolbar](_static/figure-toolbar.png)
-    * figure pan ![bk-tool-icon-pan](_static/bk-tool-icon-pan.svg) (mouse drag): figure view moving.
-    * rectangle-tool ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg) (mouse drag): select electrodes for setting its state and category.
-    * zoom figure ![bk-tool-icon-wheel-zoom](_static/bk-tool-icon-wheel-zoom.png) (mouse wheel): figure view zoom
-    * wheel figure ![bk-tool-icon-wheel-pan](_static/bk-tool-icon-wheel-pan.png) (mouse wheel): figure view vertical moving
-    * image pan ![bk-tool-icon-box-edit](_static/bk-tool-icon-box-edit.png): moving background image. (shifted-drag) move/scale image inside the dragged rectangle.
-    * reset ![bk-tool-icon-reset](_static/bk-tool-icon-reset.svg): reset figure view
-    * hover hint ![bk-tool-icon-hover](_static/bk-tool-icon-hover.svg): display electrode information when mouse moves on electrodes.
-    * bokeh logo ![bk-logo-small](_static/bk-logo-small.png): goto bokeh website.
-  * Figures
-    * electrodes
-      * black : unselected electrodes
-      * green: selected electrodes
-      * red: un-selectable (forbidden) electrodes
-      * yellow: highlighted electrodes that related to the electrode captured by rectangle-tool.
-    * background image
+* ![bk-tool-icon-pan](_static/bk-tool-icon-pan.svg) (mouse drag): figure view moving.
+* ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg) (mouse drag): select electrodes for
+  setting its state and category.
+* ![bk-tool-icon-wheel-zoom](_static/bk-tool-icon-wheel-zoom.png) (mouse wheel): figure view zoom
+* ![bk-tool-icon-wheel-pan](_static/bk-tool-icon-wheel-pan.png) (mouse wheel): vertical moving viewport.
+* ![bk-tool-icon-box-edit](_static/bk-tool-icon-box-edit.png): moving background image.
+  (shifted-drag) move/scale image inside the dragged rectangle.
+* ![bk-tool-icon-reset](_static/bk-tool-icon-reset.svg): reset figure view
+* ![bk-tool-icon-hover](_static/bk-tool-icon-hover.svg): display electrode information when mouse
+  moves on electrodes.
+* ![bk-logo-small](_static/bk-logo-small.png): bokeh logo. Goto bokeh website on clicking.
 
-      Atlas mouse image that controlled by right controls.
-* Right panel
-  * Atlas Brain control groups. (required extra package. check [Atlas Mouse Brain](atlas))
+### Figure Panel
 
-    Control image’s scaling and rotating. (move controlled by figure-tools)
-  * Electrode Density Curve along shanks
+#### electrodes
 
-    display electrode density curve (blue) along shanks.
+![custom-chmap](_static/custom-chmap.png)
+
+Electrode colors indicate:
+
+* black : selectable electrodes
+* green: selected electrodes
+* red: un-selectable (forbidden) electrodes
+* yellow: highlighted electrodes that related to the electrode captured by ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg).
+
+#### Background Image
+
+Atlas mouse image. It requires extra package. Please check [Atlas Mouse Brain](atlas).
+
+### Right Panel
+
+![fig4a-right](_static/fig4a-right.png)
+
+All components have a common layout structures:
+
+```default
++-----------------+-------+-------+-----------+--------+
+| visible_switch? | title | help? | controls? | status |
++-----------------+-------+-------+-----------+--------+
+| custom contents                                      |
++------------------------------------------------------+
+```
 
 ## Build your first channelmap
 

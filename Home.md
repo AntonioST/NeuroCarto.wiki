@@ -10,18 +10,18 @@ a given electrode-density blueprint.
 
 ## Features
 
-- [x] Read/Visualize/Modify/Write Neuropixels channelmap files (\*.imro).
-- [x] Read SpikeGLX meta file (\*.meta).
+- [x] Read/Visualize/Modify/Write Neuropixels channelmap files (`*.imro`).
+- [x] Read SpikeGLX meta file (`*.meta`).
 - [x] Read/Visualize/Modify/Write Blueprint (a blueprint for generating a channelmap by a programming way).
 - [x] Show Atlas mouse brain as a background image.
   - [ ] utilities functions for controlling the atlas image.
   - [ ] probe coordinate functions
 - [x] Customize electrode selection and probe kind.
 - [x] Show channel efficiency and electrode density.
-- [x] (Experimental) Show an image file as a background image (–view=file, –view=IMAGE).
-- [x] (Experimental) Run custom scripts (–view=script).
+- [x] (Experimental) Show an image file as a background image (`-–view=file`, `-–view=IMAGE`).
+- [x] (Experimental) Run custom scripts (`–-view=script`).
   - [x] give an example script to initial a blueprint based on an experimental data.
-- [x] (Experimental) Record/Save/Load/Replay channelmap manipulate steps (branch record-steps)
+- [x] (Experimental) Record/Save/Load/Replay channelmap manipulate steps (branch `record-steps`)
 
 ## Contents
 
@@ -37,15 +37,14 @@ a given electrode-density blueprint.
   * [Commandline options](start#commandline-options)
   * [Application View](start#application-view)
   * [Build your first channelmap](start#build-your-first-channelmap)
-* [Atlas Mouse Brain](atlas)
-  * [Install](atlas#install)
-  * [Commandline options](atlas#commandline-options)
-  * [Application View](atlas#application-view)
+* [View Components](views)
+  * [Builtin Components](views#builtin-components)
+  * [Customize Components](views#customize-components)
 * [Tutorials](tutorial)
   * [Example of using library code](../blob/master/doc/source/notebooks/Example.ipynb)
   * [Extending Guideline](../blob/master/doc/source/notebooks/Extending.ipynb)
   * [Electrode selecting](../blob/master/doc/source/notebooks/Selecting.ipynb)
-  * [Extending view componint](../blob/master/doc/source/notebooks/Extending_View.ipynb)
+  * [Extending view component](../blob/master/doc/source/notebooks/Extending_View.ipynb)
   * [Statistics](../blob/master/doc/source/notebooks/Statistics.ipynb)
 
 ## Support formats
