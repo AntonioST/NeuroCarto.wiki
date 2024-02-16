@@ -2,7 +2,7 @@
 
 ## Require
 
-Require Python `3.10`, and (recommended) a Python virtual environment.
+Require `Python 3.10`, and (recommended) a Python virtual environment.
 
 ## Install
 
@@ -78,7 +78,7 @@ For contributors only.
    git submodule init doc/wiki
    git submodule update doc/wiki
    ```
-2. under doc directory. run make.
+2. under `doc` directory. run make.
    ```shell
    make markdown
    ```

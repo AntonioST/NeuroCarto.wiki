@@ -18,8 +18,10 @@ a given electrode-density blueprint.
   - [ ] probe coordinate functions
 - [x] Customize electrode selection and probe kind.
 - [x] Show channel efficiency and electrode density.
-- [x] (Experimental) Show an image file as a background image (`-–view=file`, `-–view=IMAGE`).
-- [x] (Experimental) Run custom scripts (`–-view=script`).
+- [x] (Experimental) Show an image file as a background image (`--view=file`, `--view=IMAGE`).
+  - [ ] Read image resolution tags.
+- [x] Show dynamic generated image (via `matplotlib`) as a background image.
+- [x] (Experimental) Run custom scripts (`--view=script`).
   - [x] give an example script to initial a blueprint based on an experimental data.
 - [x] (Experimental) Record/Save/Load/Replay channelmap manipulate steps (branch `record-steps`)
 
@@ -38,6 +40,7 @@ a given electrode-density blueprint.
   * [Application View](start#application-view)
   * [Build your first channelmap](start#build-your-first-channelmap)
 * [View Components](views)
+  * [User configuration](views#user-configuration)
   * [Builtin Components](views#builtin-components)
   * [Customize Components](views#customize-components)
 * [Tutorials](tutorial)
@@ -49,19 +52,19 @@ a given electrode-density blueprint.
 
 ## Support formats
 
-| package\\probe     | Neuropixels family   |
-|--------------------|----------------------|
-| native `*.imro`    | read/write           |
-| SpikeGLX `*.meta`  | read                 |
-| probeinterface     | read/write           |
-| pandas             | write                |
-| polars             | write                |
+| package\\probe    | Neuropixels family   |
+|-------------------|----------------------|
+| SpikeGLX `*.imro` | read/write           |
+| SpikeGLX `*.meta` | read                 |
+| probeinterface    | read/write           |
+| pandas            | write                |
+| polars            | write                |
 
 ## Support probe kinds
 
 ### Neuropixels probe family
 
-native file format: \*.imro.
+file format: `*.imro`.
 
 | rw\\p   | Neuropixels 1.0   | Neuropixels 2.0   | 4-shank Neuropixels 2.0   | Neuropixels Ultra   |
 |---------|-------------------|-------------------|---------------------------|---------------------|

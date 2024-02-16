@@ -2,7 +2,7 @@
 
 Run.
 
-```default
+```shell
 chmap
 ```
 
@@ -91,7 +91,7 @@ by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">
 
 ### Top Panels
 
-![probe-desp](_static/probe-desp.png) Probe[CODE] CURRENT/TOTAL.
+![probe-desp](_static/probe-desp.png) `Probe[CODE] CURRENT/TOTAL`.
 
 CODE
 : current probe type.
@@ -193,7 +193,7 @@ All components have a common layout structures:
 
 ### Saved Files
 
-Once you save a channelmap (use previous example), then you will get files under -C PATH:
+Once you save a channelmap (use previous example), then you will get files under `-C PATH`:
 
 * `First_map.imro`: channelmap file
 * `First_map.blueprint.npy`: electrode blueprint matrix

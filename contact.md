@@ -2,7 +2,7 @@
 
 ## Authors
 
-* Ta-Shun Su ([ta.shun.su@nerf.be](mailto:ta.shun.su@nerf.be))
+* Ta-Shun Su ([antoniost29@gmail.com](mailto:antoniost29@gmail.com))
 
 ## Contributors
 
