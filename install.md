@@ -10,13 +10,13 @@ Require `Python 3.10`, and (recommended) a Python virtual environment.
   So far this package hasn’t been uploaded to [https://pypi.org/](https://pypi.org/).
 
 ```shell
-pip install chmap
+pip install neurocarto
 ```
 
 ## Run
 
 ```shell
-chmap
+neurocarto
 ```
 
 ## Optional dependency packages
@@ -30,13 +30,13 @@ chmap
 
 1. create python environment. Here use `conda` as example.
    ```shell
-   conda create -n chmap python~=3.10.0
-   conda activate chmap
+   conda create -n neurocarto python~=3.10.0
+   conda activate neurocarto
    ```
 2. clone repository.
    ```shell
-   git clone https://github.com/AntonioST/chmap_editor.git
-   cd chmap_editor
+   git clone https://github.com/AntonioST/NeuroCarto.git
+   cd neura_carto
    ```
 3. update pip.
    ```shell
@@ -49,7 +49,7 @@ chmap
    ```
 5. install.
    ```shell
-   pip install dist/chmap_editor-0.0.0-py3-none-any.whl
+   pip install dist/neurocarto-0.0.0-py3-none-any.whl
    ```
 
    change version `0.0.0` to latest when needed.

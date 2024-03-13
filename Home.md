@@ -1,12 +1,13 @@
-<!-- ChmapEditor documentation master file, created by
+<!-- NeuroCarto documentation master file, created by
 sphinx-quickstart on Fri Jan  5 04:31:12 2024.
 You can adapt this file completely to your liking, but it should at least
 contain the root `toctree` directive. -->
 
-# Welcome to ChmapEditor’s documentation!
+# Welcome to NeuroCarto’s documentation!
 
-Neuropixels channelmap editor is an editor for generate a custom channelmap from
-a given electrode-density blueprint.
+NeuroCarto is a neural probe channel map editor for the Neuropixels probe family.
+It allows user to create a blueprint for arranging electrodes in a desired density
+and generate a custom channel map.
 
 ## Features
 
@@ -16,6 +17,7 @@ a given electrode-density blueprint.
 - [x] Read SpikeGLX meta file (`*.meta`).
   - [x] Read Neuropixels probe serial number
 - [x] Read/Visualize/Modify/Write Blueprint (a blueprint for generating a channelmap by a programming way).
+  - [x] show conflict areas.
 - [x] Show Atlas mouse brain as a background image.
   - [x] utilities functions for controlling the atlas image.
   - [x] probe coordinate functions
@@ -24,8 +26,9 @@ a given electrode-density blueprint.
 - [x] (Experimental) Show an image file as a background image (`--view=file`, `--view=IMAGE`).
   - [ ] Read image resolution tags.
 - [x] Show dynamic generated image (via `matplotlib`) as a background image.
-- [x] (Experimental) Run custom scripts (`--view=script`).
+- [x] Run custom scripts (`--view=script`).
   - [x] give an example script to initial a blueprint based on an experimental data.
+  - [ ] (Experimental) provided scripts
 - [x] (Experimental) Record/Save/Load/Replay channelmap manipulate steps (`--view=history`)
 
 ## Contents
