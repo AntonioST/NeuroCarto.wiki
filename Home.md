@@ -81,7 +81,4 @@ file format: `*.imro`.
 
 Please check [API](https://neurocarto.readthedocs.io/en/latest/api/neurocarto.html) for more details.
 
-## Contact Us
-
-* [Contact Us](contact)
 
