@@ -128,7 +128,7 @@ Electrode colors indicate:
 
 * black : selectable electrodes
 * green: selected electrodes
-* red: un-selectable (forbidden) electrodes
+* red: un-selectable (disabled) electrodes
 * yellow: highlighted electrodes that related to the electrode captured by ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg).
 
 #### Background Image
@@ -230,9 +230,9 @@ Once First_map.imro load, the other files are also loaded to restore states.
 
    There are recommended steps for building a blueprint.
 
-   1. Set electrodes outside the brain with **forbidden** category, so forbidden electrodes are never selected.
+   1. Set electrodes outside the brain with **Excluded** category, so forbidden electrodes are never selected.
 
-      select ![electrodes-outside](_static/electrodes-outside.png) set ![forbidden](_static/forbidden.png)
+      select ![electrodes-outside](_static/electrodes-outside.png) set ![excluded](_static/forbidden.png)
 
    2. Set electrodes around the regions of interest (Hippocampus structure here) with **Set** or **Full Density** category.
 
@@ -246,8 +246,7 @@ Once First_map.imro load, the other files are also loaded to restore states.
 
    ![custom-chmap](_static/custom-chmap.png)
 
-   If not, it means the current blueprint isn’t compatible with the Neuropixels’s hardware restriction. Please check [tips](#tips-on-building-custom-channelmap)
-
+   If not, it means the current blueprint isn’t compatible with the Neuropixels hardware restriction. Please check [tips](#tips-on-building-custom-channelmap)
 6. Type the new filename for your channelmap in **Save filename** field.
 
 7. Press **Save**.

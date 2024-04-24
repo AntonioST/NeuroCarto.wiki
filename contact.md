@@ -6,6 +6,8 @@
 
 ## Contributors
 
+* Yu-Ting Wei ([ytsimon2004@gmail.com](mailto:ytsimon2004@gmail.com))
+
 ## Bug and Issue Reports
 
 [github issue](https://github.com/AntonioST/chamap_editor/issues).

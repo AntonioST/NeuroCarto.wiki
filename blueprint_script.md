@@ -2,15 +2,17 @@
 
 **It is an experimental feature.** Run custom script.
 
-![image](_static/blueprint-script.png)
-
 ## Commandline options
 
 use `--view=script` to enable.
 
-## Configurations
+## Create an external script
 
-It uses user config. It is looked like:
+Please check the file [tests/bp_example.py](../blob/master/tests/bp_example.py)
+
+### Configurations
+
+It uses user config. To add above example:
 
 ```json
 {
@@ -22,8 +24,8 @@ It uses user config. It is looked like:
 }
 ```
 
+### Run an external script
+
 With above config, you have an action named `my`, and it will run the function `my_blueprint_script_function`.
 
-## How to create a script?
-
-Please check the file `tests/bp_example.py`
+![image](_static/blueprint-script.png)

@@ -48,9 +48,8 @@ You can put custom components in `CartoApp::views`.
   * [How to create a view?](image_plt#how-to-create-a-view)
 * [Blueprint Script View](blueprint_script)
   * [Commandline options](blueprint_script#commandline-options)
-  * [Configurations](blueprint_script#configurations)
-  * [How to create a script?](blueprint_script#how-to-create-a-script)
+  * [Create an external script](blueprint_script#create-an-external-script)
 
-## Customize Components
+**Customize Components**
 
 * [Extending view component](../blob/master/doc/source/notebooks/Extending_View.ipynb)
