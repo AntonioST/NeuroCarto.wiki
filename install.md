@@ -51,7 +51,7 @@ neurocarto
 
    change version `0.0.0` to latest when needed.
 
-   Or installing in the develope mode,
+   Or installing in the develop mode,
    ```shell
    pip install -e .
    ```
