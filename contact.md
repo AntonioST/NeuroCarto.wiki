@@ -10,4 +10,4 @@
 
 ## Bug and Issue Reports
 
-[github issue](https://github.com/AntonioST/chamap_editor/issues).
+Use the [GitHub issue tracker](https://github.com/AntonioST/NeuroCarto/issues).

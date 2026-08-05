@@ -1,17 +1,17 @@
-# Get Start
+# Getting Started
 
-Run.
+Run NeuroCarto.
 
 ```shell
 neurocarto
 ```
 
-Then your default web-browser will popup ([http://localhost:5006/](http://localhost:5006/)) with the application.
+Then your default web browser will open the application at [http://localhost:5006/](http://localhost:5006/).
 
 * **warning:**
-  we tested application in Google Chrome.
+  The application is tested in Google Chrome.
 
-## Commandline options
+## Command-line Options
 
 ```default
 usage: neurocarto [-h] [-C PATH] [-P NAME] [--selector MODULE:NAME] [--atlas NAME]
@@ -20,20 +20,20 @@ usage: neurocarto [-h] [-C PATH] [-P NAME] [--selector MODULE:NAME] [--atlas NAM
                   [FILE]
 
 positional arguments:
-  FILE                  open channelmap file.
+  FILE                  open a channelmap file.
 
 options:
   -h, --help            show this help message and exit
 
 Source:
   -C PATH, --chmap-dir PATH
-                        channel saving directory
+                        channelmap saving directory
 
 Probe:
   -P NAME, --probe NAME
-                        use probe family. default use "npx" (Neuropixels probe family).
+                        use a probe family. default is "npx" (Neuropixels probe family).
   --selector MODULE:NAME
-                        use which electrode selection method
+                        use the specified electrode selection method
 
 Atlas:
   --atlas NAME          atlas mouse brain name
@@ -41,7 +41,7 @@ Atlas:
 
 Bokeh Application:
   --config-file FILE    global config file.
-  --view MODULE:NAME    install extra views in right panel
+  --view MODULE:NAME    install extra views in the right panel
   --server-address URL
   --server-port PORT
   --no-open-browser     do not open browser when server starts
@@ -54,32 +54,32 @@ Bokeh Application:
 ### Left panel
 
 <!--copy from sphinx html output -->
-<div class="wy-table-responsive"><table class="docutils align-default">
+<table class="docutils align-default">
 <tbody>
-<tr class="row-odd"><td rowspan="4"><p><img alt="fig4a-left" src="_static/fig4a-left.png"></p></td>
+<tr class="row-odd"><td rowspan="4"><p><img alt="fig4a-left" src="_static/fig4a-left.png" /></p></td>
 <td><p><strong>ChannelMap File</strong></p>
 <dl class="simple">
-<dt>Input file</dt><dd><p>Channelmap files lists under <cite>-C PATH</cite>.</p>
+<dt>Input file</dt><dd><p>Channelmap files listed under <code class="docutils literal notranslate"><span class="pre">-C</span> <span class="pre">PATH</span></code>.</p>
 </dd>
 </dl>
 <ul class="simple">
-<li><p>New : Create a new channelmap from supporting probe types.</p></li>
-<li><p>Load : load channelmap file from the <em>Input file</em> .</p></li>
+<li><p>New : Create a new channelmap from supported probe types.</p></li>
+<li><p>Load : Load a channelmap file from the <em>Input file</em> field.</p></li>
 <li><p>Save: Save current channelmap file.</p></li>
 </ul>
 <dl class="simple">
-<dt>Save filename</dt><dd><p>The filename give to the saved channelmap file.</p>
+<dt>Save filename</dt><dd><p>The filename for the saved channelmap file.</p>
 </dd>
 </dl>
 </td>
 </tr>
 <tr class="row-even"><td><p><strong>Electrode State</strong></p>
-<p>Select/Unselect electrodes that captured by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">.</p>
+<p>Select/Unselect electrodes captured by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg" />.</p>
 </td>
 </tr>
 <tr class="row-odd"><td><p><strong>Electrode Category</strong></p>
-<p>Set electrode category for electrodes captured
-by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">.</p>
+<p>Set the electrode category for electrodes captured
+by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg" />.</p>
 </td>
 </tr>
 <tr class="row-even"><td><p><strong>Log</strong></p>
@@ -87,36 +87,36 @@ by <img alt="bk-tool-icon-box-select" src="_static/bk-tool-icon-box-select.svg">
 </td>
 </tr>
 </tbody>
-</table></div>
+</table>
 
 ### Top Panels
 
 ![probe-desp](_static/probe-desp.png) `Probe[CODE] CURRENT/TOTAL`.
 
 CODE
-: current probe type.
+: Current probe code.
 
 TOTAL
-: total channel number.
+: Total number of channels.
 
 CURRENT
-: number of electrodes selected as channels.
+: Number of electrodes selected as channels.
 
 ![figure-toolbar](_static/figure-toolbar.png)
 
-Bokeh provides figure tools, there are:
+Bokeh provides these figure tools:
 
-* ![bk-tool-icon-pan](_static/bk-tool-icon-pan.svg) (mouse drag): figure view moving.
+* ![bk-tool-icon-pan](_static/bk-tool-icon-pan.svg) (mouse drag): move the figure view.
 * ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg) (mouse drag): select electrodes for
-  setting its state and category.
-* ![bk-tool-icon-wheel-zoom](_static/bk-tool-icon-wheel-zoom.png) (mouse wheel): figure view zoom
-* ![bk-tool-icon-wheel-pan](_static/bk-tool-icon-wheel-pan.png) (mouse wheel): vertical moving viewport.
-* ![bk-tool-icon-box-edit](_static/bk-tool-icon-box-edit.png): moving background image.
+  setting their state and category.
+* ![bk-tool-icon-wheel-zoom](_static/bk-tool-icon-wheel-zoom.png) (mouse wheel): zoom the figure view.
+* ![bk-tool-icon-wheel-pan](_static/bk-tool-icon-wheel-pan.png) (mouse wheel): move the viewport vertically.
+* ![bk-tool-icon-box-edit](_static/bk-tool-icon-box-edit.png): move the background image.
   (shifted-drag) move/scale image inside the dragged rectangle.
-* ![bk-tool-icon-reset](_static/bk-tool-icon-reset.svg): reset figure view
+* ![bk-tool-icon-reset](_static/bk-tool-icon-reset.svg): reset the figure view.
 * ![bk-tool-icon-hover](_static/bk-tool-icon-hover.svg): display electrode information when mouse
   moves on electrodes.
-* ![bk-logo-small](_static/bk-logo-small.png): bokeh logo. Goto bokeh website on clicking.
+* ![bk-logo-small](_static/bk-logo-small.png): Bokeh logo. Click it to go to the Bokeh website.
 
 ### Figure Panel
 
@@ -129,17 +129,17 @@ Electrode colors indicate:
 * black : selectable electrodes
 * green: selected electrodes
 * red: un-selectable (disabled) electrodes
-* yellow: highlighted electrodes that related to the electrode captured by ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg).
+* yellow: highlighted electrodes related to electrodes captured by ![bk-tool-icon-box-select](_static/bk-tool-icon-box-select.svg).
 
 #### Background Image
 
-Atlas mouse image. It requires extra package. Please check [Atlas Mouse Brain](atlas).
+Atlas mouse image. This requires an extra package. See [Atlas Mouse Brain](atlas#atlas).
 
 ### Right Panel
 
 ![fig4a-right](_static/fig4a-right.png)
 
-All components have a common layout structures:
+All components share a common layout structure:
 
 ```default
 +-----------------+-------+-------+-----------+--------+
@@ -157,7 +157,7 @@ All components have a common layout structures:
 
    ![new-probe](_static/new-probe.png)
 
-2. Move the probe (shown in electrodes) to the proper place.
+2. Move the probe (shown as electrodes) to the proper place.
 
 3. Use rectangle-tool in the figure toolbar to select electrodes.
 
@@ -165,7 +165,7 @@ All components have a common layout structures:
 
    Selected electrodes will be kept in black and highlighted in yellow, and other electrodes will be faded.
 
-   Other electrodes are also highlighted in yellow, which indicates they will be unable to be selected,
+   Other electrodes are also highlighted in yellow, which indicates that they cannot be selected,
    according to Neuropixels’ hardware restriction.
 
    ![rect-select-electrodes](_static/rect-select-electrodes.png)
@@ -187,7 +187,7 @@ All components have a common layout structures:
 
 7. Press **Save**.
 
-   You will see the messages in **Log** said files are saved.
+   You will see messages in **Log** saying that the files were saved.
 
    ![save-log](_static/save-log.png)
 
@@ -197,21 +197,21 @@ Once you save a channelmap (use previous example), then you will get files under
 
 * `First_map.imro`: channelmap file
 * `First_map.blueprint.npy`: electrode blueprint matrix
-* `First_map.config.json`: view configurations of each component, such as the coordinate of atlas mouse image.
+* `First_map.config.json`: view configurations for each component, such as the coordinates of the atlas mouse image.
 
-Once First_map.imro load, the other files are also loaded to restore states.
+Once `First_map.imro` is loaded, the other files are also loaded to restore the saved state.
 
 ### A custom channelmap
 
 1. Press **New** and choose a probe type to create/reset an empty channelmap.
-2. (optional) Move and adjust the atlas image to proper view according to your experimental goal.
+2. (optional) Move and adjust the atlas image to the proper view for your experimental goal.
 
    For example, I want to record signals from the Hippocampus.
    1. Change **Slice view** to *coronal*. ![atlas-slice](_static/atlas-slice.png)
    2. Move **Slice Plane** to *290*.
-   3. Adjust other setting if needed.
-   4. use box-edit at the figure toolbar to move the atlas image
-      to the proper position that the probe passes through the Hippocampus.
+   3. Adjust other settings if needed.
+   4. Use box-edit in the figure toolbar to move the atlas image
+      to the proper position so that the probe passes through the Hippocampus.
 
       ![box-edit-tool-hinted](_static/box-edit-tool-hinted.png)
 
@@ -224,15 +224,15 @@ Once First_map.imro load, the other files are also loaded to restore states.
 
    ![policy-full-density](_static/policy-full-density.png)
 
-   In this step, rather than directly selecting electrodes as readout channels, we set category on captured electrodes.
-   By this category setting, we can build a blueprint for all electrodes, and the application will generate a channelmap
-   follow the given blueprint.
+   In this step, rather than directly selecting electrodes as readout channels, we set categories on captured electrodes.
+   These category settings build a blueprint for all electrodes, and the application generates a channelmap
+   that follows the given blueprint.
 
    There are recommended steps for building a blueprint.
 
    1. Set electrodes outside the brain with **Excluded** category, so forbidden electrodes are never selected.
 
-      select ![electrodes-outside](_static/electrodes-outside.png) set ![excluded](_static/forbidden.png)
+      Select ![electrodes-outside](_static/electrodes-outside.png) and set ![excluded](_static/forbidden.png).
 
    2. Set electrodes around the regions of interest (Hippocampus structure here) with **Set** or **Full Density** category.
 
@@ -242,11 +242,11 @@ Once First_map.imro load, the other files are also loaded to restore states.
    
    4. A valid channelmap will be updated automatically ![auto](_static/auto.png).
 
-5. Check text becomes ![probe-desp](_static/probe-desp.png) at the top of the figure.
+5. Check that the text becomes ![probe-desp](_static/probe-desp.png) at the top of the figure.
 
    ![custom-chmap](_static/custom-chmap.png)
 
-   If not, it means the current blueprint isn’t compatible with the Neuropixels hardware restriction. Please check [tips](#tips-on-building-custom-channelmap)
+   If not, the current blueprint is not compatible with the Neuropixels hardware restrictions. See [Tips on building custom channelmap]().
 6. Type the new filename for your channelmap in **Save filename** field.
 
 7. Press **Save**.
